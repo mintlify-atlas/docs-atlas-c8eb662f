@@ -1,0 +1,134 @@
+{
+  "projectType": "sdk-library",
+  "projectName": "NAVAI",
+  "projectDescription": "Voice-first AI SDK for building applications where agents understand speech, navigate UI automatically, and execute functions in real-time.",
+  "theme": "palm",
+  "primaryColor": "#1D9A6C",
+  "lightColor": "#0A66C2",
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/architecture",
+              "concepts/voice-runtime",
+              "concepts/navigation-system",
+              "concepts/function-execution"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/backend-setup",
+              "guides/web-integration",
+              "guides/mobile-integration",
+              "guides/dynamic-functions",
+              "guides/route-configuration",
+              "guides/cli-tools"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "advanced/custom-transport",
+              "advanced/framework-adapters",
+              "advanced/security",
+              "advanced/troubleshooting"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Backend Package",
+            "pages": [
+              "api/backend/overview",
+              "api/backend/register-routes",
+              "api/backend/client-secret",
+              "api/backend/functions-registry",
+              "api/backend/types"
+            ]
+          },
+          {
+            "group": "Frontend Package",
+            "pages": [
+              "api/frontend/overview",
+              "api/frontend/use-web-voice-agent",
+              "api/frontend/build-agent",
+              "api/frontend/backend-client",
+              "api/frontend/runtime-config",
+              "api/frontend/types"
+            ]
+          },
+          {
+            "group": "Mobile Package",
+            "pages": [
+              "api/mobile/overview",
+              "api/mobile/use-mobile-voice-agent",
+              "api/mobile/agent-runtime",
+              "api/mobile/webrtc-transport",
+              "api/mobile/types"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Examples",
+        "groups": [
+          {
+            "group": "Integration Examples",
+            "pages": [
+              "examples/express-backend",
+              "examples/react-vite",
+              "examples/react-native",
+              "examples/nextjs",
+              "examples/laravel-backend"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Voice-first AI agent with natural speech understanding",
+    "Automatic UI navigation via voice commands",
+    "Real-time frontend and backend function execution",
+    "Multi-platform support (Web, React Native, Expo)",
+    "Dynamic function discovery and loading",
+    "Secure OpenAI Realtime integration with ephemeral credentials",
+    "Framework-agnostic design with adapters for major frameworks"
+  ],
+  "publicApiSurface": [
+    "@navai/voice-backend: registerNavaiExpressRoutes",
+    "@navai/voice-backend: createRealtimeClientSecret",
+    "@navai/voice-backend: loadNavaiFunctions",
+    "@navai/voice-backend: resolveNavaiBackendRuntimeConfig",
+    "@navai/voice-frontend: useWebVoiceAgent",
+    "@navai/voice-frontend: buildNavaiAgent",
+    "@navai/voice-frontend: createNavaiBackendClient",
+    "@navai/voice-frontend: resolveNavaiFrontendRuntimeConfig",
+    "@navai/voice-frontend: loadNavaiFunctions",
+    "@navai/voice-mobile: useMobileVoiceAgent",
+    "@navai/voice-mobile: createNavaiMobileAgentRuntime",
+    "@navai/voice-mobile: createReactNativeWebRtcTransport",
+    "@navai/voice-mobile: createNavaiMobileBackendClient",
+    "CLI: navai-generate-web-loaders",
+    "CLI: navai-generate-mobile-loaders",
+    "CLI: navai-setup-voice-frontend",
+    "CLI: navai-setup-voice-mobile"
+  ]
+}
